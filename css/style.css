@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.header {
+    background-color: #635854;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border-bottom: 4px solid #3596F5;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    margin: auto;
+    justify-content: space-between;
+    max-width: 1280px;
+}
+
+.navbar-menu {
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    display: flex;
+    text-align: center;
+}
+
+.navbar-item {
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.navbar-link {
+    text-decoration: none;
+    color: #fff;
+}
+
+.navbar-link-active  {
+    text-decoration: none;
+    color: #fff;
+}
+
+.navbar-text {
+    display: block;
+    color: #fff;
+    margin-bottom: 4px;
+    font-size: 14px;
+    line-height: 16px;
+}
+
+.navbar-contacts {
+    text-align: right;
+}
+
+.navbar-phone {
+    font-weight: 700;
+    font-size: 17px;
+    line-height: 20px;
+    text-decoration: none;
+    color: #fff;
+}
+
+.nebos {
+    margin: 60px 0px 0px 320px;
+}
+
+.main {
+    display: flex;
+}
+
+.main-text p {
+    text-align: center;
+}
+
+.Vje {
+    font-size: 37px;
+    margin: 150px 0px 0px 150px;
+    color: #635854;
+}
+
+.Etaj {
+    margin: 100px 0px 0px 150px;
+}
+
+.kne {
+    margin: 100px 0px 0px 150px;
+}
+
+button {
+    color: #fff;
+    background-color: #3596F5;
+    width: 300px;
+    height: 50px;
+    border: #3596F5 solid 2px;
+    border-radius: 6px;
+}
+
+footer {
+    background-color: #D7D7D7;
+    margin: 100px 0px 0px 0px;
+    border-top: #3596F5 4px solid;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 80px;
+    display: flex;
+    color: #635854;
+}
+
+.tel {
+    padding-left: 50px;
+}
+
+.Vk {
+    padding-left: 70px;
+}
+
+.social-networks {
+    margin-left: 10px;
+}
+
+.PolitK {
+    padding-top: 25px;
+    color: #635854;
+    padding-left: 700px;
+}
+
+.PubO {
+    padding-top: 25px;
+    color: #635854;
+    padding-left: 20px;
+}
+
+.Contacts {
+    padding-top: 25px;
+    color: #635854;
+    padding-left: 20px;
+}
